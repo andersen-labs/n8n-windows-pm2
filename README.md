@@ -1,3 +1,5 @@
+<p align="center"><img src="https://raw.githubusercontent.com/andersen-labs/.github/main/profile/assets/repos/n8n-windows-pm2.svg" width="100%" alt="n8n-windows-pm2"></p>
+
 <div align="center">
 
 # n8n on Windows · pm2
